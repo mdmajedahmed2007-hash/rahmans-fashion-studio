@@ -1,0 +1,10 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html{scroll-behavior:smooth} body{overflow-x:hidden}
+::selection{background:#c39a3b;color:#0d0b08}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.marquee-track{animation:marquee 30s linear infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.floaty{animation:floaty 5s ease-in-out infinite}
+.gold-line{background:linear-gradient(90deg,transparent,#c39a3b,transparent);height:1px}
+.arch{border-radius:999px 999px 28px 28px}
+input,select,textarea{outline:none} input:focus,select:focus,textarea:focus{border-color:#c39a3b!important;box-shadow:0 0 0 3px rgba(195,154,59,.22)}
